@@ -1,5 +1,5 @@
-print "Math..."
+print("Math...")
 from test import math
 
-print "Concrete..."
+print("Concrete...")
 from test import concrete
