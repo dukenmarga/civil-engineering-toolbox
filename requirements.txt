@@ -1,0 +1,6 @@
+CherryPy>=18.10.0
+Mako>=1.3.0
+Routes>=2.5.1
+numpy>=1.26.0
+matplotlib>=3.8.0
+sympy>=1.12.0

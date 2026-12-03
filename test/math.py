@@ -21,6 +21,6 @@ class Math(unittest.TestCase):
             places=2, msg="2 km is not 2000 m")
 
 testSuite = unittest.TestSuite()
-testSuite.addTest(unittest.makeSuite(Math))
+testSuite.addTest(unittest.defaultTestLoader.loadTestsFromTestCase(Math))
 a = unittest.TextTestRunner()
 a.run(testSuite)

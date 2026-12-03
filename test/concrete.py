@@ -72,6 +72,6 @@ class Concrete(unittest.TestCase):
             places=6, msg="NOT OK")
 
 testSuite = unittest.TestSuite()
-testSuite.addTest(unittest.makeSuite(Concrete))
+testSuite.addTest(unittest.defaultTestLoader.loadTestsFromTestCase(Concrete))
 a = unittest.TextTestRunner()
 a.run(testSuite)
